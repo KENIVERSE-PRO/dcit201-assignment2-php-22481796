@@ -2,8 +2,7 @@
 
 - **Full Name:** GBENYO KENNEDY
 - **Student ID:** 22481796
-- **Repository:** `https://github.com/<your-username>/dcit201-assignment2-php-22481796`
-
+- **Repository:** https://github.com/KENIVERSE-PRO/dcit201-assignment2-php-22481796.git
 ---
 
 ## How to Run Each Question
