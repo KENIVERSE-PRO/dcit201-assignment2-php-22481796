@@ -157,4 +157,4 @@ Fatal error: Cannot override final method Product::getSku() in FoodItem.php on l
 ---
 
 ## AI Tool Usage Statement
-An AI assistant was used to help structure the PHP classes, verify edge-case handling, and draft documentation. I reviewed the code, understand every line, and am able to explain and demonstrate it during the lab.
+An AI assistant was used to explain the code I have written.
